@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0D0B14">
+<title>Dictée</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="view"></div>
+
+<nav class="tabs" id="tabs" aria-label="Navigation principale">
+  <a href="#accueil" data-r="accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 5.8L20 10l-5.6 2.2L12 18l-2.4-5.8L4 10l5.6-2.2z"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Accueil</span></a>
+  <a href="#dictees" data-r="dictees"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg><span>Dictées</span></a>
+  <a href="#regles" data-r="regles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z"/><path d="M6 10.5V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 8v6"/></svg><span>Règles</span></a>
+  <a href="#mots" data-r="mots"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span>Mots</span></a>
+</nav>
+<div class="toast" id="toast" role="status"><span id="toastT"></span><button id="toastB" type="button">Annuler</button></div>
+<div id="modal"></div>
+
+<script src="data.js"></script>
+<script src="regles/orthographe.js"></script>
+<script src="regles/homophones.js"></script>
+<script src="regles/accords.js"></script>
+<script src="regles/conjugaison.js"></script>
+<script src="regles/ponctuation.js"></script>
+<script src="regles/grammaire.js"></script>
+<script src="vocabulaire/themes-1.js"></script>
+<script src="vocabulaire/themes-2.js"></script>
+<script src="vocabulaire/themes-3.js"></script>
+<script src="audio/manifeste.js"></script>
+<script src="correction.js"></script>
+<script src="app.js"></script>
+<script src="christus.js"></script>
+</body>
+</html>
